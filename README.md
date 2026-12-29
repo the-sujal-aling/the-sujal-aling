@@ -28,8 +28,6 @@ Email Me 👉 ✉️ **sujalaling383@gmail.com** For Collaboration or Anything E
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=the-sujal-aling&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 
 ### 🔝 Top Contributed Repo
